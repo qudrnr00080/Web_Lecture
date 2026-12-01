@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>나만의 프로필 카드 만들기</h1>
+
+    이름:
+    <input type="text" id="name" value="홍길동">
+    <br>
+
+    자기소개:
+    <textarea id="intro">안녕하세요</textarea>
+    <br>
+
+    배경색:
+    <input type="color" id="color" value="#add8e6">
+
+    글자 크기:
+    <select id="size">
+        <option value="16px">16px</option>
+        <option value="20px">20px</option>
+        <option value="24px">24px</option>
+        <option value="30px">30px</option>
+    </select>
+    <br>
+
+    <button id="reset">초기화</button>
+
+    <div id="card">
+        <h2 id="profileName">홍길동</h2>
+        <p id="profileintro">안녕하세요!</p>
+    </div>
+
+    <script>
+        let name = document.querySelector("#name");
+        let intro = document.querySelector("#intro");
+        let color = document.querySelector("#color");
+        let size = document.querySelector("#size");
+        let resetBtn = document.querySelector("#reset");
+        let card = document.querySelector("#card");
+        let profileName = document.querySelector("#profileName");
+        let profileintro = document.querySelector("#profileintro");
+
+        card.style.width = "80%";
+        card.style.height = "300px";
+        card.style.textAlign = "center";
+
+        
+        name.addEventListener("input", function () {
+            profileName.textContent = name.value;
+        });
+
+        intro.addEventListener("input", function () {
+            profileintro.textContent = intro.value;
+        });
+
+        color.addEventListener("input", function () {
+            card.style.backgroundColor = color.value;
+        });
+
+        size.addEventListener("change", function () {
+            card.style.fontSize = size.value;
+        });
+
+        resetBtn.addEventListener("click", function () {
+            name.value = "홍길동";
+            intro.value = "안녕하세요";
+            color.value = "#add8e6";
+            size.value = "16px";
+
+            profileName.textContent = "홍길동";
+            profileintro.textContent = "안녕하세요!";
+            card.style.backgroundColor = "#add8e6";
+            card.style.fontSize = "16px";
+        });
+    </script>
+</body>
+
+</html>
