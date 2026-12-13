@@ -8,15 +8,22 @@
 </head>
 <body>
     <h1>마법의 책</h1>
-    <img src="image/book.png" alt="">
-    <textarea id="bookresult" disabled style="background-color: white;">책이 답 할 내용</textarea>
-    
-    
-    <input type="text" style="width: 300px; height: 300;"> <br>
-    <button id="open">책 펼치기</button>
-    <div>
-        <a href="Main.html" class="back"><button>돌아가기</button></a>
+
+    <div class="container">
+        <img src="image/book.png" alt="">
+        <div class="right-box">
+            <textarea id="bookresult" disabled>책이 답 할 내용</textarea>
+            <div class="input-group">
+                <input type="text" placeholder="여기에 질문하세요">
+                <button id="open">책 펼치기</button>
+            </div>
+        </div>
     </div>
+
+    <div class="back">
+        <a href="Main.html"><button>돌아가기</button></a>
+    </div>
+
     <script src="bookscript.js"></script>
 </body>
 </html>

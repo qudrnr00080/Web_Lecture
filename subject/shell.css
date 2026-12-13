@@ -1,0 +1,89 @@
+body {
+    background-image: url(image/shellbackground.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    text-align: center;
+    margin: 35px 0 0;
+    font-size: 46px;
+    letter-spacing: 5px;
+    color: #f5f3ff;
+    text-shadow:
+        0 0 12px rgba(167, 139, 250, 0.95),
+        0 0 26px rgba(129, 140, 248, 0.8),
+        0 4px 10px rgba(0, 0, 0, 0.95);
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+img {
+    width: 380px;
+    height: 380px;
+    object-fit: contain;
+}
+
+.right-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+textarea {
+   width: 380px;
+    height: 250px;
+    margin: 0;
+    box-sizing: border-box;
+    border: none;
+    background: url('image/shell_text.png') no-repeat center;
+    background-size: 100% 100%;
+    color: #e8fff9;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.6;
+    padding: 24px;
+}
+
+form {
+    display: flex;
+    gap: 8px;
+}
+
+form input[type="text"] {
+    flex: 1;
+    background-color: #0d2b26;
+    color: #e8fff9;
+    border: 1px solid #5ef2df;
+    border-radius: 5px;
+}
+
+#back {
+    padding: 0 0 25px 30px;
+}
+
+#pull {
+    background-color: #2dd4bf;
+    color: #072420;
+    border: 1px solid #5ef2df;
+    border-radius: 5px;
+}
+
+#back button{
+    width: 120px;
+    height: 45px;
+    
+    background-color: #19301e;
+    color: #ffffff;
+    border: 1px solid #c4b5fd;
+}

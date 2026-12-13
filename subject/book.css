@@ -1,31 +1,88 @@
- body {
-            background-image: url(image/book_back.png);
-            background-repeat: no-repeat;
-            background-size: cover;
-        }
-        
-        img {
-            float: left;
-            width: 500px;
-            height: 500px;
-        }
-        
-        textarea {
-            margin-top: 100px;
-            width: 300px;
-            height: 200px;
-        }
-        
-        h1 {
-            text-align: center;
+body {
+    background-image: url(image/Book_BG_v2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
 
-        }
-        
-        #open {
-        
-        }
+h1 {
+    text-align: center;
+    margin: 35px 0 0;
+    font-size: 46px;
+    letter-spacing: 5px;
+    color: #fffbeb;
+    text-shadow:
+        0 0 12px rgba(245, 198, 105, 0.95),
+        0 0 26px rgba(168, 85, 247, 0.8),
+        0 4px 10px rgba(0, 0, 0, 0.95);
+}
 
-        .back{
-            
-        }
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
 
+img {
+    width: 380px;
+    height: 380px;
+    object-fit: contain;
+}
+
+.right-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+textarea {
+    width: 380px;
+    height: 250px;
+    margin: 0;
+    box-sizing: border-box;
+    border: none;
+    background: url('image/book_text.png') no-repeat center;
+    background-size: 100% 100%;
+    color: #fff8e7;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.6;
+    padding: 24px;
+}
+
+.input-group, form {
+    display: flex;
+    gap: 8px;
+}
+
+input[type="text"] {
+    flex: 1;
+    background-color: #1b163a;
+    color: #fff8e7;
+    border: 1px solid #f5c669;
+    border-radius: 5px;
+}
+
+.back {
+    padding: 0 0 25px 30px;
+}
+
+#open {
+    background-color: #f5c669;
+    color: #1b163a;
+    border: 1px solid #f5c669;
+    border-radius: 5px;
+}
+
+.back button {
+    width: 120px;
+    height: 45px;
+    background-color: #221c35;
+    color: #ffffff;
+    border: 1px solid #c4b5fd;
+}
